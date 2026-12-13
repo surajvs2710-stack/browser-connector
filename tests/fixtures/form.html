@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Connector Test Form</title></head>
+<body>
+  <h1>Connector Test Form</h1>
+  <label for="name">Name</label>
+  <input id="name" type="text" placeholder="Type here">
+  <button id="go" type="button">Greet</button>
+  <p id="out">waiting</p>
+  <a href="/form.html#again" id="again">Again</a>
+  <script>
+    document.getElementById("go").addEventListener("click", () => {
+      const value = document.getElementById("name").value;
+      document.getElementById("out").textContent = "Hello, " + value + "!";
+    });
+  </script>
+</body>
+</html>

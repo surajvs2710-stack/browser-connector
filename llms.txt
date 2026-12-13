@@ -1,0 +1,7 @@
+# browser-connector
+> Dependency-light MCP stdio server driving a local Chromium over CDP, with first-class tab enumeration/closing. Author: Suraj Singh.
+
+- README.md: usage, tools, configuration, safety
+- docs/ARCHITECTURE.md: components and data flow
+- src/server.js: MCP entry; src/browser.js: CDP client; src/tools.js: tools
+- Never publish browser profiles/cookies/sessions; profile/ is git-ignored.

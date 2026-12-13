@@ -1,0 +1,10 @@
+profile/
+**/profile/
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+node_modules/
+downloads/
+.DS_Store

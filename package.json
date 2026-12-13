@@ -1,0 +1,20 @@
+{
+  "bin": {
+    "browser-connector": "src/server.js"
+  },
+  "description": "Dependency-light MCP stdio server that drives a local Chromium over CDP, with first-class tab enumeration and tab closing.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "name": "browser-connector",
+  "scripts": {
+    "demo": "node client/demo.mjs",
+    "start": "node src/server.js",
+    "syntax": "node --check src/server.js && node --check src/browser.js && node --check src/proxy-relay.js && node --check src/tools.js && node --check src/ws.js && node --check client/demo.mjs && node --check client/call.mjs && node --check tests/integration.mjs",
+    "test:integration": "node tests/integration.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "author": "Suraj Singh"
+}

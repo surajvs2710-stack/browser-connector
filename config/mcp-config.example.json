@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "browser-connector": {
+      "command": "node",
+      "args": [
+        "/path/to/browser-connector/src/server.js"
+      ],
+      "env": {
+        "BROWSER_CONNECTOR_CDP_PORT": "9223"
+      }
+    }
+  }
+}
